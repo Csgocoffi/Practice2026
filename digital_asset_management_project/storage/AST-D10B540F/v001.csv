@@ -1,0 +1,4 @@
+product_id,name,owner,status
+P-001,Личный кабинет,Команда A,active
+P-002,Мобильное приложение,Команда B,active
+P-003,Архивный портал,Команда C,archived

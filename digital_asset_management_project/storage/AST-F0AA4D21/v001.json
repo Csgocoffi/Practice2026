@@ -1,0 +1,15 @@
+{
+  "required": [
+    "title",
+    "category",
+    "owner",
+    "status"
+  ],
+  "statuses": [
+    "Черновик",
+    "Активен",
+    "Архивирован"
+  ],
+  "versioning": true,
+  "checksum": "SHA-256"
+}
